@@ -1,0 +1,77 @@
+:root {
+  --navy-deep: #0b1120;
+  --navy-rich: #131c38;
+  --navy-soft: #1e293b;
+  --purple-royal: #6d28d9;
+  --purple-bright: #7c3aed;
+  --purple-glow: rgba(124, 58, 237, 0.35);
+  --lavender-soft: #ede9fe;
+  --lavender-mid: #ddd6fe;
+  --lavender-light: #c4b5fd;
+  --white: #ffffff;
+  --text-light: #f1f5f9;
+  --text-muted-light: #cbd5e1;
+  --glass-bg: rgba(15, 23, 42, 0.56);
+  --glass-bg-soft: rgba(255, 255, 255, 0.05);
+  --glass-bg-hover: rgba(124, 58, 237, 0.14);
+  --glass-border: rgba(196, 181, 253, 0.2);
+  --glass-border-strong: rgba(196, 181, 253, 0.42);
+  --shadow-glass: 0 16px 40px rgba(4, 7, 16, 0.48);
+  --shadow-purple: 0 18px 44px rgba(109, 40, 217, 0.3),
+    0 0 24px rgba(124, 58, 237, 0.18);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --transition-fast: 0.22s ease;
+  --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--navy-deep);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+  color: var(--text-light);
+  background-color: var(--navy-deep);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}

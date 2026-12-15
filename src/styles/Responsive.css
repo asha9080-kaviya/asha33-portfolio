@@ -1,0 +1,156 @@
+@media (max-width: 1080px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: inline-flex;
+  }
+
+  .mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 24px 20px;
+    background: var(--navy-deep);
+    border-top: 1px solid rgba(221, 214, 254, 0.14);
+  }
+
+  .mobile-drawer .navbar-link {
+    padding: 11px 14px;
+    width: 100%;
+  }
+
+  .home-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    text-align: center;
+  }
+
+  .home-content {
+    align-items: center;
+  }
+
+  .home-actions,
+  .home-highlights {
+    justify-content: center;
+  }
+
+  .about-card,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-block {
+    padding: 64px 0;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .home-section {
+    min-height: auto;
+    padding: 56px 0;
+  }
+
+  .home-name {
+    font-size: 2.55rem;
+  }
+
+  .home-title {
+    font-size: 1.32rem;
+  }
+
+  .portrait-wrapper {
+    width: 290px;
+  }
+
+  .profile-grid,
+  .project-features-grid,
+  .skills-categories,
+  .certificates-grid,
+  .achievements-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-banner,
+  .project-body,
+  .about-card,
+  .profile-card,
+  .contact-info-card,
+  .contact-form-card,
+  .internship-card {
+    padding: 24px 20px;
+  }
+
+  .tab-panel {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .home-name {
+    font-size: 2.15rem;
+  }
+
+  .home-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .home-actions .btn {
+    width: 100%;
+  }
+
+  .portrait-wrapper {
+    width: 250px;
+  }
+
+  .profile-info-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .profile-info-value {
+    text-align: left;
+  }
+
+  .tabs-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .education-timeline {
+    padding-left: 26px;
+  }
+
+  .education-node {
+    left: -24px;
+    width: 16px;
+    height: 16px;
+  }
+
+  .language-card {
+    width: 100%;
+  }
+}
